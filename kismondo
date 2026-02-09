@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Kismondou | Entradas y reservas VIP</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0b0b14;
+      color: #ffffff;
+    }
+    header {
+      background: linear-gradient(90deg, #6a00ff, #ff006a);
+      padding: 30px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      letter-spacing: 3px;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 18px;
+      opacity: 0.9;
+    }
+    nav {
+      background: #000;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover { color: #ff006a; }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819');
+      background-size: cover;
+      background-position: center;
+      padding: 120px 20px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 15px;
+      text-shadow: 3px 3px 10px #000;
+    }
+    .hero p {
+      font-size: 22px;
+      max-width: 700px;
+      margin: auto;
+      text-shadow: 2px 2px 8px #000;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 35px;
+      background: #ff006a;
+      color: #fff;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn:hover { background: #6a00ff; }
+
+    section {
+      max-width: 1200px;
+      margin: 70px auto;
+      padding: 0 20px;
+    }
+    section h3 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #ff006a;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #151525;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card-content { padding: 25px; }
+    .card h4 { color: #ff006a; margin-top: 0; }
+
+    .price {
+      font-size: 26px;
+      font-weight: bold;
+      margin: 15px 0;
+    }
+
+    .brand {
+      background: #151525;
+      padding: 35px;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    footer {
+      background: #000;
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>KISMONDOU</h1>
+  <p>Entradas digitales · Reservas VIP · Vida nocturna</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#servicios">Entradas</a>
+  <a href="#marcas">Marcas</a>
+  <a href="#promocion">Promociones</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero" id="inicio">
+  <h2>La noche empieza con un clic</h2>
+  <p>Compra entradas para discotecas y eventos, accede a zonas VIP y vive la mejor experiencia nocturna sin colas ni complicaciones.</p>
+  <a class="btn" href="#servicios">Ver eventos</a>
+</section>
+
+<section>
+  <h3>¿Qué es Kismondou?</h3>
+  <p style="text-align:center; max-width:900px; margin:auto;">
+    Kismondou es una plataforma digital que facilita la compra de entradas y la gestión de reservas VIP para discotecas y eventos.
+    Nuestro objetivo es conectar a los amantes de la música y el entretenimiento con las mejores salas de España de forma rápida,
+    segura y cómoda.
+  </p>
+</section>
+
+<section id="servicios">
+  <h3>Tipos de entrada</h3>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1541532713592-79a0317b6b77">
+      <div class="card-content">
+        <h4>Básica</h4>
+        <p>Entrada + 1 consumición</p>
+        <p>Sin cancelación</p>
+        <p>10% descuento en consumiciones online</p>
+        <div class="price">Desde 10€</div>
+        <a class="btn" href="#">Comprar</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063">
+      <div class="card-content">
+        <h4>Premium</h4>
+        <p>Entrada + 1 consumición</p>
+        <p>Cancelación incluida</p>
+        <p>Acceso a zonas premium</p>
+        <p>30% descuento en consumiciones</p>
+        <div class="price">Desde 18€</div>
+        <a class="btn" href="#">Comprar</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7">
+      <div class="card-content">
+        <h4>VIP</h4>
+        <p>Entrada anticipada + 1 consumición</p>
+        <p>Cancelación garantizada</p>
+        <p>Acceso a zonas VIP y reservados</p>
+        <p>55% descuento en consumiciones</p>
+        <div class="price">Desde 35€</div>
+        <a class="btn" href="#">Comprar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="marcas">
+  <h3>Nuestras marcas</h3>
+  <div class="grid">
+    <div class="brand">
+      <h4>Alekiss</h4>
+      <p>Marca económica y práctica, enfocada en la zona de Toledo.</p>
+    </div>
+    <div class="brand">
+      <h4>Kismale</h4>
+      <p>Servicio con mayor valor añadido en Castilla-La Mancha.</p>
+    </div>
+  </div>
+</section>
+
+<section id="promocion">
+  <h3>Promociones y comunicación</h3>
+  <p style="text-align:center; max-width:900px; margin:auto;">
+    Promociones por compra anticipada, descuentos especiales, eventos exclusivos y ventajas VIP.
+    Publicidad en redes sociales como Instagram y TikTok, colaboraciones con DJs y comunicación directa
+    mediante email y notificaciones personalizadas.
+  </p>
+</section>
+
+<section id="contacto">
+  <h3>Contacto</h3>
+  <p style="text-align:center;">Email: info@kismondou.com</p>
+  <p style="text-align:center;">Disponible 24/7 en web y app móvil</p>
+</section>
+
+<footer>
+  <p>© 2026 Kismondou S.L. · Entradas oficiales y experiencias nocturnas</p>
+</footer>
+
+</body>
+</html>
